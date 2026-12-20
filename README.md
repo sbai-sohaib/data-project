@@ -58,4 +58,5 @@ erDiagram
         NUMBER prof_id FK
         VARCHAR2 role
         VARCHAR2 remarque
-    }```
+    }
+```
